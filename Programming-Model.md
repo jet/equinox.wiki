@@ -4,7 +4,7 @@ This article mixes two concerns: the programming model, and the `Equinox.Cosmos`
 
 That will happen in due course - contributions are welcome ;)
 
-# Storage model (see [source](https://github.com/jet/equinox/blob/wip/src/Equinox.Cosmos/Cosmos.fs#L94))
+# Storage model (see [source](https://github.com/jet/equinox/blob/cosmos/src/Equinox.Cosmos/Cosmos.fs#L6))
 
 ## Batches
 
@@ -124,7 +124,7 @@ When running a decision process, we thus have the following stages:
 3b. if there is a conflict, take the conflicting events that other writers have produced since step 1, `fold` them into our state, and go back to 2 (the CosmosDb stored procedure sends them back immediately at zero cost or latency)
 4. if it makes sense for our scenario, hold the _state_, _position_ and _etag_ in our cache. When a reader comes along, do a point-read of the _tip_ and jump straight to step 2 if nothing has been modified.
 
-# Sync stored procedure high level flow (see [source](https://github.com/jet/equinox/blob/wip/src/Equinox.Cosmos/Cosmos.fs#L338))
+# Sync stored procedure high level flow (see [source](https://github.com/jet/equinox/blob/cosmos/src/Equinox.Cosmos/Cosmos.fs#L338))
 
 The `sync` stored procedure takes a document as input which is almost identical to the format of the _tip_ batch (in fact, if the stream is found to be empty, it forms the template for the first document created in the stream). The request includes the following elements:
 
