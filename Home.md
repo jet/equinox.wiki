@@ -1,7 +1,15 @@
-Welcome to the equinox wiki!
+Welcome to the Equinox wiki!
 
 TL;DR excuses, excuses, WIP, :under-construction:
 
-As noted in the contributing section, we're in soft-launched mode so the docs are woefully incomplete.
+Maxim: They say you should always release while you're still embarrassed to do so; **we are**.
 
-Also, as a result, taking external contributions is not going to be where you and us would like it to be right away...
+Solution: claim we've not yet released ;)
+
+Seriously: this is not released, it's a soft-launched open source repo at version 0.0.1. _It is **not** a proper open source project yet, unfortunately_. 
+
+- the samples are simply incomplete (see https://github.com/jet/equinox/issues/56), but this is actively being fixed (see https://github.com/jet/equinox/pulls/55)
+- there is no documentation, aside from the samples (a low level spec-example resides at https://github.com/jet/equinox/wiki/Programming-Model in the interim)
+- There is a vague placeholder [[Roadmap]] for now, which is really an unordered backlog. There will be a significant update when this repo as a whole reaches 0.1.
+- There is absolutely an intention to make this be a proper open-source project; we're absolutely not making that claim right now
+- As noted in the contributing section, we're simply not ready yet (we have CLAs and legals all ready; this is purely a matter of having bandwidth given the priority of getting the system as a whole usable in terms of samples and documentation)...
