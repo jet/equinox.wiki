@@ -1,4 +1,8 @@
-Welcome to the Equinox wiki!
+Jet 😍 F# and Event Sourcing; open sourcing Equinox has been a long journey; we're _nearly_ there!
+
+Please refer to the [FAQ](https://github.com/jet/equinox/wiki/FAQ) and [README.md](https://github.com/jet/equinox/blob/master/README.md) for background info and (**especially while we remain pr-release**), the [[Roadmap]] and excuses below.
+
+----
 
 TL;DR excuses, excuses, WIP, :under-construction:
 
@@ -6,7 +10,7 @@ Maxim: They say you should always release while you're still embarrassed to do s
 
 Solution: claim we've not yet released ;)
 
-Seriously: this is not released, it's a soft-launched open source repo at version 0.0.1. _It is **not** a proper open source project yet, unfortunately_. 
+Seriously: this is not released, it's a soft-launched open source repo at version 0.0.1. _It is **not** a proper open source project yet, unfortunately_.
 
 - the samples are simply incomplete (see https://github.com/jet/equinox/issues/56), but this is actively being fixed (see https://github.com/jet/equinox/pulls/55)
 - there is no documentation, aside from the samples (a low level spec-example resides at https://github.com/jet/equinox/wiki/Programming-Model in the interim)
