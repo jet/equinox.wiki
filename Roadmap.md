@@ -1,4 +1,4 @@
-#V ery likely to happen and/or people looking at it:
+# Very likely to happen and/or people looking at it:
 
 - GitHub releases in line with NuGet releases (Azure DevOps Pipelines config is incomplete at this point in time)
 - Extend samples to demonstrate full end to end-wiring when using `Equinox.Handler` (see https://github.com/jet/equinox/pulls/55)
