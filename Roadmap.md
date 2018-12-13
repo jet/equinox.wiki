@@ -1,8 +1,8 @@
 # Very likely to happen and/or people looking at it:
 
 - GitHub releases in line with NuGet releases (Azure DevOps Pipelines config is incomplete at this point in time)
-- Extend samples to demonstrate full end to end-wiring when using `Equinox.Handler` (see https://github.com/jet/equinox/pulls/55)
-
+- Extend samples and templates; see [#57](https://github.com/jet/equinox/issues/57)
+- Enable snapshots to be stored outside of the main collection in `Equinox.Cosmos` see [#61](https://github.com/jet/equinox/issues/61)
 - `Equinox.Cosmos.Projector` - helpers to consume events from the Azure DocumentDb Changefeed (no blueprints as yet)
     - Maybe fully wired Kafka feeding example?
 
@@ -21,11 +21,10 @@ EventStore, and it's Store adapter is the most proven and is pretty feature rich
 
 - While the plan is to support linux and MacOS, there is a failing test on each, and basic validation of low hanging fruit in terms of polishing the developer experience has yet to be paved
 - Performance tuning for non-store-specific logic; no perf tuning has been done to date (though some of the Store/Domain implementations do show perf-optimized fold implementation techniques). While in general the work is I/O bound, there are definitely opportunities to use `System.IO.Pipelines` etc, and the `MemoryStore` and CLI gives a good testbed to drive this improvement.
-- Templates (select a backend and you get an app with a baseline config targeting that)
 
 ## Wouldn't it be nice - `Equinox.Cosmos`:
 
 - Multiple writers support for `u`nfolds (at present a `sync` completely replaces the unfolds in the Tip; this will be extended by having the stored proc maintain the union of the unfolds in play (both for semi-related services and for blue/green deploy scenarios); TBD how we decide when a union that's no longer in use gets removed)
-- performance improvements in loading logic (we read Tip and then re-read it when loading backwards atm)
-- `_etag`-based consistency
+- performance improvements in loading logic
+- `_etag`-based consistency checks?
 - Perf tuning of `JObject` vs `UTF-8` arrays
